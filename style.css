@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5fb;
+    color: #26344a;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #263f75;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dce6ff;
+}
+
+.logo {
+    background: white;
+    color: #263f75;
+    padding: 15px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    color: #66758c;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #263f75;
+    margin-top: 12px;
+}
+
+/* Form */
+
+.form-section,
+.applications-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #263f75;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d1d9e6;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #4266ae;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #365b9e;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.cancel-btn {
+    background: #697586;
+}
+
+/* Search and Filter */
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Job Cards */
+
+.job-card {
+    border: 1px solid #e1e6ef;
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+    background: #fbfcff;
+}
+
+.job-card h3 {
+    color: #263f75;
+    margin-bottom: 10px;
+}
+
+.job-card p {
+    margin: 7px 0;
+    font-size: 14px;
+    color: #59677c;
+}
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.Applied {
+    background: #dceaff;
+    color: #2458a0;
+}
+
+.Interview {
+    background: #fff0cc;
+    color: #946000;
+}
+
+.Selected {
+    background: #d7f5df;
+    color: #18743a;
+}
+
+.Rejected {
+    background: #ffe0e0;
+    color: #b52b2b;
+}
+
+.job-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.edit-btn {
+    background: #e49a28;
+}
+
+.delete-btn {
+    background: #d94242;
+}
+
+#emptyMessage {
+    text-align: center;
+    padding: 25px;
+    color: #8290a3;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #718096;
+    font-size: 13px;
+}
+
+/* Mobile Responsive Design */
+
+@media(max-width: 700px) {
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    .container {
+        padding: 12px;
+    }
+
+    .job-actions {
+        flex-wrap: wrap;
+    }
+}

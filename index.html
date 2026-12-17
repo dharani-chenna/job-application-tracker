@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <div>
+                <h1>Job Application Tracker</h1>
+                <p>Manage and track your job applications</p>
+            </div>
+            <span class="logo">JT</span>
+        </header>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Applications</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Applied</h3>
+                <p id="appliedCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Interview</h3>
+                <p id="interviewCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Selected</h3>
+                <p id="selectedCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- Add Application Form -->
+        <section class="form-section">
+
+            <h2 id="formHeading">Add New Application</h2>
+
+            <form id="jobForm">
+
+                <input type="hidden" id="editId">
+
+                <div class="form-grid">
+
+                    <div>
+                        <label>Company Name</label>
+                        <input type="text" id="company"
+                               placeholder="Enter company name" required>
+                    </div>
+
+                    <div>
+                        <label>Job Role</label>
+                        <input type="text" id="role"
+                               placeholder="Enter job role" required>
+                    </div>
+
+                    <div>
+                        <label>Job Location</label>
+                        <input type="text" id="location"
+                               placeholder="Enter location">
+                    </div>
+
+                    <div>
+                        <label>Application Date</label>
+                        <input type="date" id="date" required>
+                    </div>
+
+                    <div>
+                        <label>Application Status</label>
+                        <select id="status">
+                            <option value="Applied">Applied</option>
+                            <option value="Interview">Interview</option>
+                            <option value="Selected">Selected</option>
+                            <option value="Rejected">Rejected</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" id="submitBtn">
+                        Add Application
+                    </button>
+
+                    <button type="button" id="cancelBtn"
+                            class="cancel-btn" hidden>
+                        Cancel Edit
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Search and Filter -->
+        <section class="applications-section">
+
+            <h2>My Applications</h2>
+
+            <div class="filters">
+
+                <input type="text" id="search"
+                       placeholder="Search company or job role...">
+
+                <select id="filterStatus">
+                    <option value="All">All Status</option>
+                    <option value="Applied">Applied</option>
+                    <option value="Interview">Interview</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+            </div>
+
+            <!-- Applications List -->
+            <div id="jobList" class="job-list"></div>
+            <p id="emptyMessage">No job applications found.</p>
+
+        </section>
+
+        <footer>
+            <p>Job Application Tracker | Built using HTML, CSS & JavaScript</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
